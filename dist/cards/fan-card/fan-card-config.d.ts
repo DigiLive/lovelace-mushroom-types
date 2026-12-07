@@ -3,6 +3,7 @@ import { AppearanceSharedConfig } from "../../shared/config/appearance-config";
 import { EntitySharedConfig } from "../../shared/config/entity-config";
 import { LovelaceCardConfig } from "../../ha";
 export type FanCardConfig = LovelaceCardConfig & EntitySharedConfig & AppearanceSharedConfig & ActionsSharedConfig & {
+    icon_color?: string;
     icon_animation?: boolean;
     show_percentage_control?: boolean;
     show_oscillate_control?: boolean;
@@ -32,6 +33,7 @@ export declare const fanCardConfigStruct: import("superstruct").Struct<{
     secondary_info: "none" | "state" | "name" | "last-changed" | "last-updated";
     icon_type: "none" | "icon" | "entity-picture";
     collapsible_controls: boolean;
+    icon_color: string;
     icon_animation: boolean;
     show_percentage_control: boolean;
     show_oscillate_control: boolean;
@@ -44,6 +46,7 @@ export declare const fanCardConfigStruct: import("superstruct").Struct<{
     grid_options?: any;
     visibility?: any;
 }, {
+    icon_color: import("superstruct").Struct<string, null>;
     icon_animation: import("superstruct").Struct<boolean, null>;
     show_percentage_control: import("superstruct").Struct<boolean, null>;
     show_oscillate_control: import("superstruct").Struct<boolean, null>;

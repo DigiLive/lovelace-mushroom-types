@@ -7,6 +7,7 @@ export type MediaPlayerMediaControl = (typeof MEDIA_LAYER_MEDIA_CONTROLS)[number
 export declare const MEDIA_PLAYER_VOLUME_CONTROLS: readonly ["volume_mute", "volume_set", "volume_buttons"];
 export type MediaPlayerVolumeControl = (typeof MEDIA_PLAYER_VOLUME_CONTROLS)[number];
 export type MediaPlayerCardConfig = LovelaceCardConfig & EntitySharedConfig & AppearanceSharedConfig & ActionsSharedConfig & {
+    icon_color?: string;
     use_media_info?: boolean;
     show_volume_level?: boolean;
     volume_controls?: MediaPlayerVolumeControl[];
@@ -36,6 +37,7 @@ export declare const mediaPlayerCardConfigStruct: import("superstruct").Struct<{
     secondary_info: "none" | "state" | "name" | "last-changed" | "last-updated";
     icon_type: "none" | "icon" | "entity-picture";
     collapsible_controls: boolean;
+    icon_color: string;
     use_media_info: boolean;
     show_volume_level: boolean;
     volume_controls: ("volume_mute" | "volume_set" | "volume_buttons")[];
@@ -48,6 +50,7 @@ export declare const mediaPlayerCardConfigStruct: import("superstruct").Struct<{
     grid_options?: any;
     visibility?: any;
 }, {
+    icon_color: import("superstruct").Struct<string, null>;
     use_media_info: import("superstruct").Struct<boolean, null>;
     show_volume_level: import("superstruct").Struct<boolean, null>;
     volume_controls: import("superstruct").Struct<("volume_mute" | "volume_set" | "volume_buttons")[], import("superstruct").Struct<"volume_mute" | "volume_set" | "volume_buttons", {

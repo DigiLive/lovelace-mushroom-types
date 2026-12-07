@@ -1,4 +1,4 @@
-import { CSSResultGroup, nothing } from "lit";
+import { CSSResultGroup, nothing, TemplateResult } from "lit";
 import { HomeAssistant, HumidifierEntity, LovelaceCard, LovelaceCardEditor } from "../../ha";
 import "../../shared/badge-icon";
 import "../../shared/button";
@@ -16,8 +16,9 @@ export declare class HumidifierCard extends MushroomBaseCard<HumidifierCardConfi
     protected get hasControls(): boolean;
     setConfig(config: HumidifierCardConfig): void;
     private _handleAction;
-    protected render(): import("lit-html").TemplateResult | typeof nothing;
-    protected renderBadge(entity: HumidifierEntity): import("lit-html").TemplateResult<1> | typeof nothing;
-    renderActionBadge(entity: HumidifierEntity): import("lit-html").TemplateResult<1> | typeof nothing;
+    protected render(): TemplateResult | typeof nothing;
+    protected renderIcon(stateObj: HumidifierEntity, icon?: string): TemplateResult;
+    protected renderBadge(entity: HumidifierEntity): TemplateResult<1> | typeof nothing;
+    renderActionBadge(entity: HumidifierEntity): TemplateResult<1> | typeof nothing;
     static get styles(): CSSResultGroup;
 }

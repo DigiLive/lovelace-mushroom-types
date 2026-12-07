@@ -23,6 +23,7 @@ export declare class MediaPlayerCard extends MushroomBaseCard<MediaPlayerCardCon
     updateActiveControl(): void;
     private _handleAction;
     protected render(): TemplateResult | typeof nothing;
+    protected renderIcon(stateObj: MediaPlayerEntity, icon?: string): TemplateResult;
     private renderOtherControls;
     private renderActiveControl;
     static get styles(): CSSResultGroup;

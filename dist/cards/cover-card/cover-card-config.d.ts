@@ -3,6 +3,7 @@ import { AppearanceSharedConfig } from "../../shared/config/appearance-config";
 import { EntitySharedConfig } from "../../shared/config/entity-config";
 import { LovelaceCardConfig } from "../../ha";
 export type CoverCardConfig = LovelaceCardConfig & EntitySharedConfig & AppearanceSharedConfig & ActionsSharedConfig & {
+    icon_color?: string;
     show_buttons_control?: boolean;
     show_position_control?: boolean;
     show_tilt_position_control?: boolean;
@@ -29,6 +30,7 @@ export declare const coverCardConfigStruct: import("superstruct").Struct<{
     primary_info: "none" | "state" | "name" | "last-changed" | "last-updated";
     secondary_info: "none" | "state" | "name" | "last-changed" | "last-updated";
     icon_type: "none" | "icon" | "entity-picture";
+    icon_color: string;
     show_buttons_control: boolean;
     show_position_control: boolean;
     show_tilt_position_control: boolean;
@@ -40,6 +42,7 @@ export declare const coverCardConfigStruct: import("superstruct").Struct<{
     grid_options?: any;
     visibility?: any;
 }, {
+    icon_color: import("superstruct").Struct<string, null>;
     show_buttons_control: import("superstruct").Struct<boolean, null>;
     show_position_control: import("superstruct").Struct<boolean, null>;
     show_tilt_position_control: import("superstruct").Struct<boolean, null>;

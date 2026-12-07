@@ -5,6 +5,7 @@ import { EntitySharedConfig } from "../../shared/config/entity-config";
 export declare const VACUUM_COMMANDS: readonly ["on_off", "start_pause", "stop", "locate", "clean_spot", "return_home"];
 export type VacuumCommand = (typeof VACUUM_COMMANDS)[number];
 export type VacuumCardConfig = LovelaceCardConfig & EntitySharedConfig & AppearanceSharedConfig & ActionsSharedConfig & {
+    icon_color?: string;
     icon_animation?: boolean;
     commands?: VacuumCommand[];
 };
@@ -30,6 +31,7 @@ export declare const vacuumCardConfigStruct: import("superstruct").Struct<{
     primary_info: "none" | "state" | "name" | "last-changed" | "last-updated";
     secondary_info: "none" | "state" | "name" | "last-changed" | "last-updated";
     icon_type: "none" | "icon" | "entity-picture";
+    icon_color: string;
     icon_animation: boolean;
     commands: string[];
     hold_action?: any;
@@ -40,6 +42,7 @@ export declare const vacuumCardConfigStruct: import("superstruct").Struct<{
     grid_options?: any;
     visibility?: any;
 }, {
+    icon_color: import("superstruct").Struct<string, null>;
     icon_animation: import("superstruct").Struct<boolean, null>;
     commands: import("superstruct").Struct<string[], import("superstruct").Struct<string, null>>;
     entity: import("superstruct").Struct<string, null>;

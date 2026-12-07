@@ -30,6 +30,7 @@ export declare class CoverCard extends MushroomBaseCard<CoverCardConfig, CoverEn
     private onCurrentPositionChange;
     private _handleAction;
     protected render(): TemplateResult | typeof nothing;
+    private _computeColor;
     protected renderIcon(stateObj: CoverEntity, icon?: string): TemplateResult;
     private renderNextControlButton;
     private renderActiveControl;
